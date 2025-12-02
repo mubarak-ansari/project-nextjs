@@ -27,6 +27,28 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+         <header className="w-full max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+          <div className="flex items-center space-x-3">
+            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-600 to-sky-500 flex items-center justify-center text-white font-bold">
+              GP
+            </div>
+            <span className="text-lg font-semibold text-slate-800">MyApp</span>
+          </div>
+          <nav className="hidden md:flex items-center space-x-6 text-sm text-slate-600">
+            <a className="hover:text-slate-900" href="/">Home</a>
+            <a className="hover:text-slate-900" href="/about">About</a>
+            <a className="hover:text-slate-900" href="/contact">Contact</a>
+            <a className="hover:text-slate-900" href="/service">Service</a>
+            <button className="ml-2 px-4 py-2 rounded-md bg-white border border-slate-200 text-slate-800 hover:shadow">
+              Sign in
+            </button>
+          </nav>
+          <button className="md:hidden p-2 rounded-md bg-white border border-slate-200">
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </header>
         {children}
       </body>
     </html>
